@@ -181,10 +181,15 @@ h1 span { color: transparent; background: linear-gradient(120deg, var(--accent),
 .projects-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; align-items: stretch; }
 .current-projects { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-bottom: 18px; }
 .demo-figure { margin: 0 0 16px; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: #101d2a; }
-.demo-figure img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: contain; }
+.demo-figure a, .demo-figure img { display: block; width: 100%; }
+.demo-figure img { height: auto; }
+.demo-figure a:focus-visible { outline-offset: -4px; }
 .demo-figure figcaption { padding: 6px 10px; color: #c6d8e9; font-size: .75rem; }
-.demo-cards .project-card > .demo-figure { margin: 14px 14px 0; }
+.demo-cards .project-card > .demo-figure { margin: 0; }
 .demo-cards .agent-project { display: block; min-height: 0; }
+.demo-cards > .help-card:has(> .demo-figure) { padding-inline: 0; padding-top: 0; }
+.demo-cards > .help-card:has(> .demo-figure) > :not(.demo-figure) { margin-inline: 22px; }
+.demo-cards .demo-figure { border: 0; border-radius: 0; }
 @media (min-width: 761px) and (max-width: 1040px) {
   .demo-cards.current-projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
