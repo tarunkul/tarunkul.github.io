@@ -1,4 +1,4 @@
-const CACHE = 'tarun-portfolio-v15';
+const CACHE = 'tarun-portfolio-v16';
 const ASSETS = [
   './',
   './index.html',
