@@ -2,7 +2,6 @@
   const root = document.documentElement;
   const themeToggle = document.getElementById('themeToggle');
   const header = document.querySelector('.site-header');
-  const progress = document.getElementById('scrollProgress');
   const menuToggle = document.getElementById('menuToggle');
   const navLinks = document.getElementById('navLinks');
   const toast = document.getElementById('toast');
@@ -51,21 +50,9 @@
   const updateScroll = () => {
     const y = window.scrollY;
     header?.classList.toggle('scrolled', y > 18);
-    const max = document.documentElement.scrollHeight - window.innerHeight;
-    if (progress) progress.style.width = `${max > 0 ? (y / max) * 100 : 0}%`;
   };
   updateScroll();
   window.addEventListener('scroll', updateScroll, { passive: true });
-
-  const revealObserver = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        revealObserver.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.13 });
-  document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
   const sections = [...document.querySelectorAll('main section[id]')];
   const navAnchors = [...document.querySelectorAll('.nav-links a')];
@@ -90,17 +77,6 @@
     } catch {
       showToast('Email: tarun.kul@gmail.com');
     }
-  });
-
-  document.getElementById('contactForm')?.addEventListener('submit', event => {
-    event.preventDefault();
-    const form = new FormData(event.currentTarget);
-    const name = String(form.get('name') || '').trim();
-    const email = String(form.get('email') || '').trim();
-    const message = String(form.get('message') || '').trim();
-    const subject = encodeURIComponent(`AI project discussion from ${name || 'a visitor'}`);
-    const body = encodeURIComponent(`Hello Dr. Tarun,\n\nProblem / data / workflow and desired outcome:\n${message}\n\nRegards,\n${name}\n${email}`);
-    window.location.href = `mailto:tarun.kul@gmail.com?subject=${subject}&body=${body}`;
   });
 
   const year = document.getElementById('currentYear');

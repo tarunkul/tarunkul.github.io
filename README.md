@@ -1,7 +1,5 @@
 # Tarun Kulshrestha — Personal Portfolio
 
-![Portfolio preview](assets/portfolio-preview.png)
-
 A modern, responsive personal site for discussing difficult applied AI problems, technical collaborations, and research-to-prototype work. It is ready for direct deployment on GitHub Pages without npm or a build process.
 
 ## Portfolio positioning
@@ -9,8 +7,9 @@ A modern, responsive personal site for discussing difficult applied AI problems,
 The homepage is organized around a client-first journey:
 
 - Clear applied-AI positioning and project discussion path in the first viewport
-- Four problem areas: documents, private knowledge, visual data, and AI feasibility
-- Selected non-confidential prototypes: DocsMind and BusinessAgent OS
+- Six expertise areas, including voice AI, business automation, and AI feasibility
+- Current ToroTensor work, the DocsMind working prototype, and the BusinessAgent OS product direction
+- Four engagement options and direct email links for projects, research, and workshops
 - Research credibility through curated publications and PolyU/UBDA experience
 - Technical depth and selected workshops as supporting evidence
 
@@ -83,4 +82,4 @@ git push
 - Share image: `assets/og-cover.svg`
 - Deployment checklist: `DEPLOYMENT.md`
 
-The contact form opens a pre-filled email in the visitor's default email application; its form data is not stored by the site. The live site uses [MapMyVisitors](https://mapmyvisitors.com/) for anonymous traffic analytics such as page views, approximate location, referrer, and device/browser information. It does not identify visitors by name; MapMyVisitors processes analytics requests under its [privacy policy](https://mapmyvisitors.com/b/policy).
+Contact links open the visitor's default email application with a subject for the selected inquiry. The live site uses [MapMyVisitors](https://mapmyvisitors.com/) for traffic analytics. MapMyVisitors processes analytics requests under its [privacy policy](https://mapmyvisitors.com/b/policy).
