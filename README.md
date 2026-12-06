@@ -79,7 +79,7 @@ git push
 - Content: `index.html`
 - Design: `styles.css`
 - Interactions: `script.js`
-- Share image: `assets/og-cover.svg`
+- Share image: `assets/og-cover.png` (source: `assets/og-cover.svg`)
 - Deployment checklist: `DEPLOYMENT.md`
 
 Contact links open the visitor's default email application with a subject for the selected inquiry. The live site uses [MapMyVisitors](https://mapmyvisitors.com/) for traffic analytics. MapMyVisitors processes analytics requests under its [privacy policy](https://mapmyvisitors.com/b/policy).

@@ -1,4 +1,4 @@
-const CACHE = 'tarun-portfolio-v12';
+const CACHE = 'tarun-portfolio-v13';
 const ASSETS = [
   './',
   './index.html',
@@ -6,7 +6,7 @@ const ASSETS = [
   './script.js',
   './site.webmanifest',
   './assets/favicon.svg',
-  './assets/og-cover.svg',
+  './assets/og-cover.png',
   './assets/images/tarun-kulshrestha.jpg'
 ];
 self.addEventListener('install', event => {

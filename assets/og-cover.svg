@@ -10,10 +10,10 @@
   <rect x="75" y="76" width="58" height="58" rx="16" fill="#62e6c8"/>
   <text x="104" y="114" font-family="Arial, sans-serif" font-size="20" font-weight="900" text-anchor="middle" fill="#07111f">TK</text>
   <text x="75" y="214" font-family="Arial, sans-serif" font-size="61" font-weight="800" fill="#edf5ff">Tarun Kulshrestha</text>
-  <text x="75" y="269" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#7aa7ff">Applied AI Researcher &amp; Engineer</text>
+  <text x="75" y="269" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#7aa7ff">Applied AI Researcher · Director, ToroTensor</text>
   <rect x="76" y="305" width="600" height="5" rx="3" fill="url(#accent)"/>
-  <text x="75" y="373" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#edf5ff">Difficult AI problems →</text>
-  <text x="75" y="414" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#edf5ff">practical, working systems.</text>
+  <text x="75" y="373" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#edf5ff">Research-Backed AI.</text>
+  <text x="75" y="414" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#edf5ff">Built for Real-World Impact.</text>
   <text x="75" y="475" font-family="Arial, sans-serif" font-size="19" fill="#9bb0c8">Documents · Private AI · Computer Vision · Research → Prototype</text>
   <g transform="translate(810 185)">
     <rect width="285" height="64" rx="17" fill="#10253a" stroke="#38526c"/>
