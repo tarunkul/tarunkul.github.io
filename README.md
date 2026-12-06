@@ -13,7 +13,6 @@ The homepage is organized around a client-first journey:
 - Selected non-confidential prototypes: DocsMind and BusinessAgent OS
 - Research credibility through curated publications and PolyU/UBDA experience
 - Technical depth and selected workshops as supporting evidence
-- A downloadable résumé as a secondary reference
 
 ## GitHub Pages address
 
@@ -81,7 +80,6 @@ git push
 - Content: `index.html`
 - Design: `styles.css`
 - Interactions: `script.js`
-- Resume: `assets/Tarun_Kulshrestha_Resume.pdf`
 - Share image: `assets/og-cover.svg`
 - Deployment checklist: `DEPLOYMENT.md`
 
