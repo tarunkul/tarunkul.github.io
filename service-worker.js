@@ -1,4 +1,4 @@
-const CACHE = 'tarun-portfolio-v9';
+const CACHE = 'tarun-portfolio-v10';
 const ASSETS = [
   './',
   './index.html',
@@ -6,7 +6,8 @@ const ASSETS = [
   './script.js',
   './site.webmanifest',
   './assets/favicon.svg',
-  './assets/og-cover.svg'
+  './assets/og-cover.svg',
+  './assets/images/tarun-kulshrestha.jpg'
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
