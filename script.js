@@ -72,10 +72,10 @@
 
   document.getElementById('copyEmail')?.addEventListener('click', async () => {
     try {
-      await navigator.clipboard.writeText('tarun.kul@gmail.com');
+      await navigator.clipboard.writeText('tarun@torotensor.com');
       showToast('Email copied');
     } catch {
-      showToast('Email: tarun.kul@gmail.com');
+      showToast('Email: tarun@torotensor.com');
     }
   });
 
